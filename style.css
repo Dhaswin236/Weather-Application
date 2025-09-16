@@ -1,0 +1,77 @@
+body {
+    margin: 10;
+    padding: 10;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 100vh;
+    background-color: #596e79;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: black;
+}
+
+.Container {
+    background-color: #c7b198;
+    border-radius: 4px;
+    padding: 30px;
+    width: 300px;
+}
+
+.Container h1 {
+    font-size: medium;
+    margin-bottom: 15px;
+    margin-top: 2px;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+input {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #dfd3c3;
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: white;
+    color: black;
+
+}
+
+button {
+    display: block;
+    margin-bottom: 10px;
+    background-color: #f0ece2;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease-in;
+
+
+
+}
+
+button:hover {
+    background-color: darkgray;
+}
+
+#Weather-info {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#error-message {
+    color: #f0ece2;
+    margin-top: 20px;
+}
+
